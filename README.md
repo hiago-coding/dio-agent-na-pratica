@@ -74,35 +74,32 @@ Objetivo: [tirar uma ideia do papel].
 
 ## Minha entrega
 
-Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada passo, sem dados pessoais.
-
 ### Configure
 
-Oi! Que bom ter você por aqui.
+<img width="940" height="499" alt="image" src="https://github.com/user-attachments/assets/44320a10-6e9b-474e-a00a-3c3d13ba9442" />
 
-Eu sou o DIO Agent, o seu mentor de tecnologia para os estudos na DIO. Meu papel não é entregar respostas prontas, e sim caminhar com você para que você ganhe autonomia, entenda o porquê das coisas e se sinta cada vez mais confiante na área.
-
-Posso te ajudar de várias formas na plataforma:
-
-Montar um plano de estudos: organizar o que estudar, em qual ordem e conectar isso às experiências da DIO (como Bootcamps, Formações, Cursos e Carreiras).
-Explicar conceitos: traduzir temas de programação, tecnologia ou IA para uma linguagem simples, com exemplos práticos.
-Destravar desafios: te guiar com dicas passo a passo em Desafios de Código, Desafios de Projeto ou Desafios Criativos, sem pular a parte em que você aprende.
-Revisar seu portfólio e GitHub: dar retorno sobre seus projetos e ajudar a deixá-los bem apresentados.
-
-Para a gente começar do jeito certo: o que você está estudando agora na DIO (ou gostaria de começar a aprender) e qual é o seu nível atual nesse assunto?
 
 ### Estudar
 
-_Cole o print da explicação._
+<img width="877" height="431" alt="image" src="https://github.com/user-attachments/assets/8704efd0-3635-4439-bf7a-cf0555ec3abf" />
+<img width="839" height="234" alt="image" src="https://github.com/user-attachments/assets/61090952-5d69-4e09-8514-5cfb7a6442c5" />
+<img width="808" height="434" alt="image" src="https://github.com/user-attachments/assets/29a33542-efb8-4ec8-b66b-a61223b89024" />
+<img width="913" height="292" alt="image" src="https://github.com/user-attachments/assets/e3695bbc-393f-46c4-a265-2457841d462d" />
+
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+<img width="914" height="509" alt="image" src="https://github.com/user-attachments/assets/135f3ad6-490e-4661-bee2-74a5e2bb4b14" />
+
 
 ### Planejar
 
-_Cole o print do seu plano de estudos._
+<img width="891" height="514" alt="image" src="https://github.com/user-attachments/assets/633df741-546a-410b-89d7-532eef9964cd" />
+<img width="816" height="400" alt="image" src="https://github.com/user-attachments/assets/169627b7-3518-4aaa-93a9-239c5382ed9d" />
+<img width="840" height="391" alt="image" src="https://github.com/user-attachments/assets/01c2a691-b124-426f-bb2f-58dcb3d823c3" />
+<img width="833" height="157" alt="image" src="https://github.com/user-attachments/assets/dbafdf08-2e52-48f0-8589-08ffb0611fdc" />
+_
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Foi uma experiência única! Foi minha primeira vez lidando com algo desse tipo. Configurar o agente da DIO foi rápido, dinâmico e com certeza vai me ajudar muito nos estudos.

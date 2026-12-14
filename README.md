@@ -89,6 +89,8 @@ Objetivo: [tirar uma ideia do papel].
 
 ### Praticar
 
+<img width="481" height="173" alt="image" src="https://github.com/user-attachments/assets/4d244390-7326-4e50-a9fa-2e568da4ad9d" />
+
 <img width="914" height="509" alt="image" src="https://github.com/user-attachments/assets/135f3ad6-490e-4661-bee2-74a5e2bb4b14" />
 
 

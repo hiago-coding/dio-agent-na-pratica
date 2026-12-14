@@ -78,7 +78,18 @@ Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada p
 
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+Oi! Que bom ter você por aqui.
+
+Eu sou o DIO Agent, o seu mentor de tecnologia para os estudos na DIO. Meu papel não é entregar respostas prontas, e sim caminhar com você para que você ganhe autonomia, entenda o porquê das coisas e se sinta cada vez mais confiante na área.
+
+Posso te ajudar de várias formas na plataforma:
+
+Montar um plano de estudos: organizar o que estudar, em qual ordem e conectar isso às experiências da DIO (como Bootcamps, Formações, Cursos e Carreiras).
+Explicar conceitos: traduzir temas de programação, tecnologia ou IA para uma linguagem simples, com exemplos práticos.
+Destravar desafios: te guiar com dicas passo a passo em Desafios de Código, Desafios de Projeto ou Desafios Criativos, sem pular a parte em que você aprende.
+Revisar seu portfólio e GitHub: dar retorno sobre seus projetos e ajudar a deixá-los bem apresentados.
+
+Para a gente começar do jeito certo: o que você está estudando agora na DIO (ou gostaria de começar a aprender) e qual é o seu nível atual nesse assunto?
 
 ### Estudar
 
